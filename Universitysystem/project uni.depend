@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1715545014 source:d:\c++\project uni\main.cpp
+	<iostream>
+	"person.h"
+	"student.h"
+	"course.h"
+	"Profs.h"
+	"University.h"
+
+1715476315 d:\c++\project uni\include\person.h
+	<iostream>
+	<string>
+
+1715542091 d:\c++\project uni\include\student.h
+	"person.h"
+
+1715542091 d:\c++\project uni\include\course.h
+	<iostream>
+	<string>
+	"student.h"
+	"Profs.h"
+
+1715542466 source:d:\c++\project uni\src\course.cpp
+	"course.h"
+
+1715476315 source:d:\c++\project uni\src\person.cpp
+	"person.h"
+
+1715542091 source:d:\c++\project uni\src\student.cpp
+	"student.h"
+
+1715476315 source:d:\c++\project uni\src\profs.cpp
+	"Profs.h"
+
+1715476315 d:\c++\project uni\include\profs.h
+	"person.h"
+
+1715542492 d:\c++\project uni\include\university.h
+	"student.h"
+	"Profs.h"
+	"course.h"
+
+1715544535 source:d:\c++\project uni\src\university.cpp
+	"University.h"
+
